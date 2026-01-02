@@ -1,0 +1,9 @@
+Name:RAGAN P GOWDA
+DATE:6/11/2025;
+DAY:THRUSDAY;
+TIME:7.30PM;
+Description:Desgined a project called address-Book which is terminal based single line command user friendly project 
+which can ease the work of storing contacts and displaying them with all the name ,email,phone number.
+here user can store and save the contact ,edit the contact ,delete the contact and also list all the contacts when nedded.
+The main goal is achived which is to remember people's name ,email_id and phone number so that it helpful when contact is lost and 
+we can't find the contact.
